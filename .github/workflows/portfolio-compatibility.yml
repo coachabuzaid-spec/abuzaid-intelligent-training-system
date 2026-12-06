@@ -1,0 +1,116 @@
+name: Portfolio compatibility
+on: [workflow_dispatch, push]
+permissions:
+  contents: read
+jobs:
+  compatibility:
+    name: ${{ matrix.os }} / Node ${{ matrix.node }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+        node: ['20', '22', '24']
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - uses: actions/checkout@v4
+        with:
+          repository: coachabuzaid-spec/abuzaid-intelligent-training-system
+          ref: ba2eb93ed3913efbfb6760e9dbd22f7309a9d61c
+          path: abuzaid-intelligent-training-system
+          persist-credentials: false
+      - name: Test abuzaid-intelligent-training-system
+        working-directory: abuzaid-intelligent-training-system
+        run: node --test
+      - uses: actions/checkout@v4
+        with:
+          repository: coachabuzaid-spec/abuzaid-fuelkit
+          ref: 85fe9370ceb200d0d75e176db107ccd787e0ab4e
+          path: abuzaid-fuelkit
+          persist-credentials: false
+      - name: Test abuzaid-fuelkit
+        working-directory: abuzaid-fuelkit
+        run: node --test
+      - uses: actions/checkout@v4
+        with:
+          repository: coachabuzaid-spec/abuzaid-training-metrics
+          ref: be0e33b28f4790210f8d8eb6f8e0f719ea3d2ff1
+          path: abuzaid-training-metrics
+          persist-credentials: false
+      - name: Test abuzaid-training-metrics
+        working-directory: abuzaid-training-metrics
+        run: node --test
+      - uses: actions/checkout@v4
+        with:
+          repository: coachabuzaid-spec/abuzaid-session-guard
+          ref: 25019ae242a13b15372016e1e17f39dc99c022ef
+          path: abuzaid-session-guard
+          persist-credentials: false
+      - name: Test abuzaid-session-guard
+        working-directory: abuzaid-session-guard
+        run: node --test
+      - uses: actions/checkout@v4
+        with:
+          repository: coachabuzaid-spec/abuzaid-glass-ui
+          ref: 45634a01d37b63551186c9d4c2e32094e726dd04
+          path: abuzaid-glass-ui
+          persist-credentials: false
+      - name: Test abuzaid-glass-ui
+        working-directory: abuzaid-glass-ui
+        run: node --test
+      - uses: actions/checkout@v4
+        with:
+          repository: coachabuzaid-spec/abuzaid-chromatic-engine
+          ref: 56d27bb012b2b92745591baf336d8cf3f4db7ca5
+          path: abuzaid-chromatic-engine
+          persist-credentials: false
+      - name: Test abuzaid-chromatic-engine
+        working-directory: abuzaid-chromatic-engine
+        run: node --test
+      - uses: actions/checkout@v4
+        with:
+          repository: coachabuzaid-spec/abuzaid-agent-flow
+          ref: 72b9a6c40dc5157063976cef73b56fb4bf5e3982
+          path: abuzaid-agent-flow
+          persist-credentials: false
+      - name: Test abuzaid-agent-flow
+        working-directory: abuzaid-agent-flow
+        run: node --test
+      - uses: actions/checkout@v4
+        with:
+          repository: coachabuzaid-spec/abuzaid-offline-sync
+          ref: 9c38a0531e9135c8237354586ec8f12f01806985
+          path: abuzaid-offline-sync
+          persist-credentials: false
+      - name: Test abuzaid-offline-sync
+        working-directory: abuzaid-offline-sync
+        run: node --test
+      - uses: actions/checkout@v4
+        with:
+          repository: coachabuzaid-spec/abuzaid-adaptive-motion
+          ref: 1f0c1c197a3b353acfe4fe7018ffbd94f6bedd14
+          path: abuzaid-adaptive-motion
+          persist-credentials: false
+      - name: Test abuzaid-adaptive-motion
+        working-directory: abuzaid-adaptive-motion
+        run: node --test
+      - uses: actions/checkout@v4
+        with:
+          repository: coachabuzaid-spec/abuzaid-macro-swap
+          ref: 6497763924b31158d66a6b26f63d8eb72b60f86a
+          path: abuzaid-macro-swap
+          persist-credentials: false
+      - name: Test abuzaid-macro-swap
+        working-directory: abuzaid-macro-swap
+        run: node --test
+      - uses: actions/checkout@v4
+        with:
+          repository: coachabuzaid-spec/abuzaid-mailcraft
+          ref: 6a9e75e73612fcd0c1c84420bc6c166be2bca810
+          path: abuzaid-mailcraft
+          persist-credentials: false
+      - name: Test abuzaid-mailcraft
+        working-directory: abuzaid-mailcraft
+        run: node --test
