@@ -1,0 +1,13 @@
+# Evidence map — initial literature review
+Updated 2026-12-06. This is a narrative, non-systematic evidence map, not a clinical guideline, formal grading exercise, or validation of AITS. The framework is authored by Coach Abuzaid; the cited researchers have not endorsed it.
+
+| Principle | Source | Practical interpretation and limits |
+|---|---|---|
+| Progressive, goal-specific resistance training (sections 2, 4, 8, 10) | Currier et al., ACSM position stand (2026), [PMID 41843416](https://pubmed.ncbi.nlm.nih.gov/41843416/), DOI 10.1249/MSS.0000000000003897 | Resistance training improves several physical qualities in healthy adults. Choose the dose for the desired outcome rather than maximizing every variable. The population is adults, not all ages or clinical groups. |
+| Weekly volume and frequency (sections 7, 12) | Pelland et al., dose-response meta-regressions, [PMID 41343037](https://pubmed.ncbi.nlm.nih.gov/41343037/) | Volume is associated with strength and hypertrophy gains, with diminishing returns; do not convert group-level curves into individual maximum recoverable volume thresholds. |
+| Proximity to failure (section 8) | Robinson et al. (2024), [PMID 38970765](https://pubmed.ncbi.nlm.nih.gov/38970765/); Refalo et al., [PMID 36334240](https://pubmed.ncbi.nlm.nih.gov/36334240/) | Proximity to failure can matter, especially for hypertrophy, but estimates and study definitions differ. Failure is not required for every set; do not equate subjective RIR with a measured physiological limit. |
+| Concurrent training (sections 4F, 9) | Schumann et al. (2022), [PMID 34757594](https://pubmed.ncbi.nlm.nih.gov/34757594/) | Combined endurance and strength training can be compatible for hypertrophy and maximal strength; explosive strength may be more sensitive to scheduling. Individual sport demands still matter. |
+| Energy estimation (section 14; companion FuelKit) | Mifflin et al. (1990), [PMID 2305711](https://pubmed.ncbi.nlm.nih.gov/2305711/) | Resting energy expenditure equations are estimates, not direct measurements or prescriptions; do not extrapolate automatically to youth or special populations. |
+
+## Evidence gaps and validation roadmap
+Sections on tendon loading, youth, masters, clinical limitations, plyometric dose, sport transfer, periodization and recovery require additional domain-specific references. AITS has not established validity, efficacy or comparative superiority. Its structural validator is not a medical screening tool. Use synthetic evaluation cases, independent expert review, and predefined error metrics before claims about effectiveness. The coaching standard's upper productive workload language is an individualized coaching aim, not a universal scientific threshold.

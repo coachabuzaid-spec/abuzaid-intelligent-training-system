@@ -28,3 +28,6 @@ This repository is an early open-source preview by Coach Abuzaid Open Source Lab
 ## License and attribution
 Source code is licensed under Apache-2.0; see LICENSE and NOTICE. The Coach Abuzaid name and branding are not licensed for implying endorsement. Project website: https://coachabuzaid.uk.
 The public coaching-standard adaptation in docs/coaching-standard-draft.md is separately licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), attributed to Mahmoud Abu Zaid (Coach Abuzaid). No license is granted to unpublished commercial systems or original private material. This is not a clinically validated coaching engine. Qualified professional review is required for individual programs. Scientific citation review and empirical evaluation remain outstanding.
+
+## Interactive lab and evidence map
+Explore the [browser-based preview](https://coachabuzaid-spec.github.io/abuzaid-intelligent-training-system/) and the [initial evidence map](docs/evidence-map.md). The lab uses pinned public source snapshots and synthetic examples; no medical claims or data collection. See [source manifest](docs/lab-sources.json).

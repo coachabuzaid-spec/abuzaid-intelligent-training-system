@@ -1,0 +1,68 @@
+[
+  {
+    "file": "aits.mjs",
+    "source": "https://github.com/coachabuzaid-spec/abuzaid-intelligent-training-system/blob/9a8dfbbc75928e07cc052938d0ec88fec52a56d6/src/validate.mjs",
+    "commit": "9a8dfbbc75928e07cc052938d0ec88fec52a56d6",
+    "license": "Apache-2.0"
+  },
+  {
+    "file": "sample.mjs",
+    "source": "https://github.com/coachabuzaid-spec/abuzaid-intelligent-training-system/blob/9a8dfbbc75928e07cc052938d0ec88fec52a56d6/examples/sample.mjs",
+    "commit": "9a8dfbbc75928e07cc052938d0ec88fec52a56d6",
+    "license": "Apache-2.0"
+  },
+  {
+    "file": "fuel.mjs",
+    "source": "https://github.com/coachabuzaid-spec/abuzaid-fuelkit/blob/50f56050630102e7b0b113e8a69721122ecbd141/src/index.mjs",
+    "commit": "50f56050630102e7b0b113e8a69721122ecbd141",
+    "license": "Apache-2.0"
+  },
+  {
+    "file": "metrics.mjs",
+    "source": "https://github.com/coachabuzaid-spec/abuzaid-training-metrics/blob/26568be7eeb588951ac718e94d13ea38103877c8/src/index.mjs",
+    "commit": "26568be7eeb588951ac718e94d13ea38103877c8",
+    "license": "Apache-2.0"
+  },
+  {
+    "file": "timer.mjs",
+    "source": "https://github.com/coachabuzaid-spec/abuzaid-session-guard/blob/044af16c1bc60c20ba574d49c88018d82ba3f9e9/src/index.mjs",
+    "commit": "044af16c1bc60c20ba574d49c88018d82ba3f9e9",
+    "license": "Apache-2.0"
+  },
+  {
+    "file": "color.mjs",
+    "source": "https://github.com/coachabuzaid-spec/abuzaid-chromatic-engine/blob/e4fd43ecafc6925da65dbd1d4adff381de6efd79/src/index.mjs",
+    "commit": "e4fd43ecafc6925da65dbd1d4adff381de6efd79",
+    "license": "Apache-2.0"
+  },
+  {
+    "file": "glass.mjs",
+    "source": "https://github.com/coachabuzaid-spec/abuzaid-glass-ui/blob/4467781627d5a4b6c3e24366154f397fa5bf232e/src/index.mjs",
+    "commit": "4467781627d5a4b6c3e24366154f397fa5bf232e",
+    "license": "Apache-2.0"
+  },
+  {
+    "file": "motion.mjs",
+    "source": "https://github.com/coachabuzaid-spec/abuzaid-adaptive-motion/blob/12d1ad5e1701d228d853c47c6d2f98ec1b4cc2be/src/index.mjs",
+    "commit": "12d1ad5e1701d228d853c47c6d2f98ec1b4cc2be",
+    "license": "Apache-2.0"
+  },
+  {
+    "file": "agents.mjs",
+    "source": "https://github.com/coachabuzaid-spec/abuzaid-agent-flow/blob/4822d98e517cba5e644ffbdb3da98359bf67f8ad/src/index.mjs",
+    "commit": "4822d98e517cba5e644ffbdb3da98359bf67f8ad",
+    "license": "Apache-2.0"
+  },
+  {
+    "file": "sync.mjs",
+    "source": "https://github.com/coachabuzaid-spec/abuzaid-offline-sync/blob/34c2bcab62073ac3b3e73e7cb1fa1041cc5a98fa/src/index.mjs",
+    "commit": "34c2bcab62073ac3b3e73e7cb1fa1041cc5a98fa",
+    "license": "Apache-2.0"
+  },
+  {
+    "file": "macro.mjs",
+    "source": "https://github.com/coachabuzaid-spec/abuzaid-macro-swap/blob/c91cd6629bb271aea503bf8198c83ce6bd9d7014/src/index.mjs",
+    "commit": "c91cd6629bb271aea503bf8198c83ce6bd9d7014",
+    "license": "Apache-2.0"
+  }
+]
