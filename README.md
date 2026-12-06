@@ -1,5 +1,5 @@
 # Abuzaid Intelligent Training System (AITS)
-**Private engineering draft · 0.1.0-alpha.1 · Not ready for public release**
+**Experimental public alpha · 0.1.0-alpha.2 · Not production-ready**
 
 Origin: Coach Abuzaid, Master Coaching Philosophy v1.0.
 Author attribution: Mahmoud Abu Zaid (Coach Abuzaid).
@@ -13,11 +13,18 @@ Requires Node.js 20 or later. No external runtime dependencies.
 - `npm run example` — inspect a synthetic example.
 
 ## Components
-- `docs/coaching-standard-draft.md`: draft public adaptation of the owner's philosophy, subject to approval.
+- `docs/coaching-standard-draft.md`: draft public adaptation of the owner's philosophy, public alpha adaptation.
 - `skills/aits-coaching/SKILL.md`: experimental agent skill instructions.
 - `src/validate.mjs`: structural validator; flags missing inputs and unsafe assumptions.
 - `test/validate.test.mjs`: initial tests.
 - `examples/`: synthetic data only.
 
 ## Release gates
-Owner approval of the public philosophy; sports science reference review; independent professional review; expanded schemas and workload accounting; adversarial AI evaluations; accessibility/documentation; license and trademark approval; clean history and secrets scan; CI verification. No release or npm publication before approval.
+further review of the public philosophy; sports science reference review; independent professional review; expanded schemas and workload accounting; adversarial AI evaluations; accessibility/documentation; license and trademark approval; clean history and secrets scan; CI verification. No stable release or package registry publication before further review.
+
+## Release status
+This repository is an early open-source preview by Coach Abuzaid Open Source Labs. The current functionality is deliberately limited to the documented scope. Passing unit tests is not evidence of clinical safety, security certification, browser compatibility or production readiness. No package has been published to npm. No guarantees are made.
+
+## License and attribution
+Source code is licensed under Apache-2.0; see LICENSE and NOTICE. The Coach Abuzaid name and branding are not licensed for implying endorsement. Project website: https://coachabuzaid.uk.
+The public coaching-standard adaptation in docs/coaching-standard-draft.md is separately licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), attributed to Mahmoud Abu Zaid (Coach Abuzaid). No license is granted to unpublished commercial systems or original private material. This is not a clinically validated coaching engine. Qualified professional review is required for individual programs. Scientific citation review and empirical evaluation remain outstanding.

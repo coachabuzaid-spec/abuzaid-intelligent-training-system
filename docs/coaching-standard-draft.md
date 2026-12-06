@@ -1,6 +1,6 @@
 # Coaching standard — draft public adaptation
 
-Source: Coach Abuzaid, Master Coaching Philosophy v1.0. This summary is not a replacement for the original and requires owner approval before disclosure.
+Source: Coach Abuzaid, Master Coaching Philosophy v1.0. This summary is not a replacement for the original and is published here as an experimental adaptation for review.
 
 1. Individualize programming; require a meaningful purpose for every exercise.
 2. Prioritize productive, recoverable stimulus; do not maximize workload by default.
@@ -22,3 +22,6 @@ Source: Coach Abuzaid, Master Coaching Philosophy v1.0. This summary is not a re
 
 ## Safety boundary
 Do not prescribe treatment, invent measurements, or infer clearance. Missing health information requires explicit limitations. Known symptoms, injuries, special populations and medical uncertainty require context-appropriate qualified professional review. Emergency symptoms require urgent medical assessment rather than a training plan. Human review remains mandatory.
+
+## Attribution and license
+Coach Abuzaid, Mahmoud Abu Zaid, Master Coaching Philosophy v1.0 (public adaptation). CC BY 4.0: https://creativecommons.org/licenses/by/4.0/. Indicate changes when adapting. This material has not undergone independent scientific validation.

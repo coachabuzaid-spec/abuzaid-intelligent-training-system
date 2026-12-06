@@ -1,2 +1,2 @@
 # Security and privacy
-Private draft. Use synthetic data only. Never commit client records, credentials, internal systems or medical records. Report issues privately to the owner through the repository's approved channel. Do not publish until a review has confirmed the full history is safe.
+This experimental alpha is not certified for production use. Never include credentials or real client data in examples or reports. Report suspected vulnerabilities privately using GitHub private vulnerability reporting when available; do not publish sensitive details in issues. No support or response-time guarantees.
