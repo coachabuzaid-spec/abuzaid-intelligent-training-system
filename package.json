@@ -1,6 +1,6 @@
 {
   "name": "abuzaid-intelligent-training-system",
-  "version": "0.1.0-alpha.3",
+  "version": "1.0.0",
   "private": true,
   "type": "module",
   "description": "Experimental decision-support and training-plan structural validation framework",

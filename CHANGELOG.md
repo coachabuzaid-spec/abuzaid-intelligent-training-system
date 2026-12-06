@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.0
+First scoped stable Node.js API release. No functional changes from qualified alpha.3. Stable structural-validation API for JSON-compatible draft training-plan objects only. The coaching philosophy adaptation and agent skill remain experimental, human-reviewed research artifacts. No medical screening, automatic clearance, workload prescription, proof of efficacy or independent scientific validation. A passing result only checks documented structural fields.
+
 ## 0.1.0-alpha.3
 
 
