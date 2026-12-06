@@ -31,3 +31,14 @@ The public coaching-standard adaptation in docs/coaching-standard-draft.md is se
 
 ## Interactive lab and evidence map
 Explore the [browser-based preview](https://coachabuzaid-spec.github.io/abuzaid-intelligent-training-system/) and the [initial evidence map](docs/evidence-map.md). The lab uses pinned public source snapshots and synthetic examples; no medical claims or data collection. See [source manifest](docs/lab-sources.json).
+
+## Alpha.3 changes
+- Structural validation rejects sparse arrays and unsafe integer set counts.
+- TypeScript declarations describe the validation result; input remains unknown until checked.
+- npm package preparation includes the coaching document referenced by the agent skill.
+- Structural validity does not indicate medical clearance, optimal workload, or training efficacy.
+
+### Installation (after this version is published)
+`npm install abuzaid-intelligent-training-system@0.1.0-alpha.3`
+
+Use `validatePlan(unknownInput)` to review required fields. Inspect `issues` and always arrange qualified human review. For the agent skill, use `skills/aits-coaching/SKILL.md` with the included `docs/coaching-standard-draft.md`. This skill does not retrain a model.

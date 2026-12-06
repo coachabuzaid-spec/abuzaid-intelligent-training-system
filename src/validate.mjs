@@ -1,6 +1,6 @@
 const isObject = value => value !== null && typeof value === 'object' && !Array.isArray(value);
 const nonempty = value => typeof value === 'string' && value.trim().length > 0;
-const positiveInt = value => Number.isInteger(value) && value > 0;
+const positiveInt = value => Number.isSafeInteger(value) && value > 0;
 const nonnegative = value => typeof value === 'number' && Number.isFinite(value) && value >= 0;
 export function validatePlan(plan) {
   const issues = [];
@@ -15,7 +15,7 @@ export function validatePlan(plan) {
     }
     if (!positiveInt(profile.availableDays) || profile.availableDays > 7)
       add('profile.availableDays','RANGE','Available days must be an integer from 1 to 7.');
-    if (!Array.isArray(profile.equipment) || profile.equipment.length === 0 || !profile.equipment.every(nonempty))
+    if (!Array.isArray(profile.equipment) || profile.equipment.length === 0 || !Array.from(profile.equipment).every(nonempty))
       add('profile.equipment','REQUIRED','List available equipment; bodyweight is valid.');
   }
   for (const key of ['assessment','strategy','volumeAnalysis','fatigueAnalysis','progression','performanceTesting','rationale','adjustmentRules']) {
@@ -25,14 +25,14 @@ export function validatePlan(plan) {
   if (!Array.isArray(plan.sessions) || !plan.sessions.length) add('sessions','REQUIRED','At least one session is required.');
   else {
     const days = new Set();
-    plan.sessions.forEach((session, i) => {
+    Array.from(plan.sessions).forEach((session, i) => {
       const p = 'sessions.'+i;
       if (!isObject(session)) { add(p,'TYPE','Session must be an object.'); return; }
       if (!positiveInt(session.day) || session.day > 7) add(p+'.day','RANGE','Use a day number 1–7.');
       else days.add(session.day);
       if (!nonempty(session.objective)) add(p+'.objective','REQUIRED','Specify a session objective.');
       if (!Array.isArray(session.exercises) || !session.exercises.length) {add(p+'.exercises','REQUIRED','At least one exercise is required.'); return;}
-      session.exercises.forEach((e,j) => {
+      Array.from(session.exercises).forEach((e,j) => {
         const q = p+'.exercises.'+j;
         if (!isObject(e)) {add(q,'TYPE','Exercise must be an object.'); return;}
         for (const k of ['name','objective','rationale','dose','intensity','progression','fatigueCost','metric'])

@@ -1,10 +1,14 @@
 {
   "name": "abuzaid-intelligent-training-system",
-  "version": "0.1.0-alpha.2",
+  "version": "0.1.0-alpha.3",
   "private": true,
   "type": "module",
   "description": "Experimental decision-support and training-plan structural validation framework",
-  "exports": "./src/validate.mjs",
+  "exports": {
+    "types": "./src/validate.d.mts",
+    "import": "./src/validate.mjs",
+    "default": "./src/validate.mjs"
+  },
   "scripts": {
     "test": "node --test",
     "example": "node examples/run.mjs"
@@ -20,5 +24,14 @@
   "homepage": "https://github.com/coachabuzaid-spec/abuzaid-intelligent-training-system#readme",
   "bugs": {
     "url": "https://github.com/coachabuzaid-spec/abuzaid-intelligent-training-system/issues"
-  }
+  },
+  "types": "./src/validate.d.mts",
+  "files": [
+    "src",
+    "NOTICE",
+    "skills",
+    "examples",
+    "docs/coaching-standard-draft.md",
+    "docs/evidence-map.md"
+  ]
 }
