@@ -59,3 +59,7 @@ Use `validatePlan(unknownInput)` to review required fields. Inspect `issues` and
 ## Flagship product workspace
 
 Try the [interactive AITS review workspace](https://coachabuzaid-spec.github.io/abuzaid-intelligent-training-system/#review) with synthetic drafts. Read the [product roadmap](docs/product-roadmap.md) and participate in [public discussions](https://github.com/coachabuzaid-spec/abuzaid-intelligent-training-system/discussions). Supporting libraries have independent release scopes. A paid coach workspace is a proposal, not an available product.
+
+## Technology & founder profile
+
+[Corporate technology profile and portfolio](https://coachabuzaid-spec.github.io/abuzaid-intelligent-training-system/technology.html). Independent initiative; no legal incorporation or commercial AITS launch asserted.
