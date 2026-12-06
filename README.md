@@ -5,7 +5,7 @@ Origin: Coach Abuzaid, Master Coaching Philosophy v1.0.
 Author attribution: Mahmoud Abu Zaid (Coach Abuzaid).
 Core: maximum productive stimulus, maximum sustainable adaptation, minimum unnecessary fatigue.
 
-This independent project explores structured, human-supervised AI-assisted training-program design. It is not an autonomous coach or medical device. A passing structural validation result does not establish safety, scientific validity, or suitability for an individual.
+AITS is the flagship product of Coach Abuzaid Open Source Labs. This independent project explores structured, human-supervised AI-assisted training-program design. It is not an autonomous coach or medical device. A passing structural validation result does not establish safety, scientific validity, or suitability for an individual.
 
 ## Quick start
 Requires Node.js 20 or later. No external runtime dependencies.
