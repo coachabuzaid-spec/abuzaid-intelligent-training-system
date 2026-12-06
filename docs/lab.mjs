@@ -1,3 +1,4 @@
+import {renderEmail} from './lab-src/mail.mjs';
 import {validatePlan} from './lab-src/aits.mjs';
 import {sample} from './lab-src/sample.mjs';
 import {estimateRestingEnergy,estimateDailyEnergy} from './lab-src/fuel.mjs';
@@ -22,3 +23,11 @@ card('Adaptive Motion','adaptive-motion','Classify an example logical swipe gest
 card('AgentFlow','agent-flow','Validate a synthetic capability allowlist. This is not an authorization layer.',[['cap','Allowed capability (read or blank)','read']],'Plan tasks',v=>planTasks([{id:'review',dependsOn:['fetch'],capabilities:[]},{id:'fetch',dependsOn:[],capabilities:['read']}],v.cap?[v.cap]:[]));
 card('OfflineSync','offline-sync','Simulate an outbox and acknowledgement. No network requests.',[['id','Operation ID','example-1'],['ack','Acknowledge (true / false)','true']],'Simulate outbox',v=>{if(!['true','false'].includes(v.ack))throw Error('Use true or false');const s=enqueue(createOutbox(),v.id,{synthetic:true});return v.ack==='true'?acknowledge(s,v.id):s});
 card('MacroSwap','macro-swap','Match one nutrient using synthetic food records. Other nutrients may differ.',[['g','Source portion (g)','100'],['nutrient','Match energyKcal / proteinG / carbsG / fatG','proteinG']],'Calculate equivalence',v=>matchNutrient({source:{name:'Synthetic A',energyKcal:100,proteinG:10,carbsG:10,fatG:2},sourceGrams:n(v,'g'),target:{name:'Synthetic B',energyKcal:200,proteinG:20,carbsG:5,fatG:10},nutrient:v.nutrient}));
+
+card('MailCraft','mailcraft','Generate an escaped HTML/plain-text sample locally. No messages are sent.',[['brand','Sample brand','Demo Studio'],['heading','Sample subject','Training update'],['body','Sample body','Your sample plan is ready.']],'Generate sample',v=>renderEmail({brand:v.brand,heading:v.heading,paragraphs:[v.body]}));
+const editor=document.querySelector('#plan-json'),result=document.querySelector('#review-result'),status=document.querySelector('#review-status');
+const loadPlan=mode=>{const p=structuredClone(sample);if(mode==='missing'){delete p.assessment;delete p.profile.recoveryContext;p.status='approved';}editor.value=JSON.stringify(p,null,2);result.textContent='';status.textContent='Sample loaded. Run the structural review.';};
+document.querySelector('#load-sample').addEventListener('click',()=>loadPlan('complete'));
+document.querySelector('#load-missing').addEventListener('click',()=>loadPlan('missing'));
+document.querySelector('#review-form').addEventListener('submit',e=>{e.preventDefault();try{if(editor.value.length>200000)throw Error('Use a smaller synthetic draft (200,000 characters maximum).');const draft=JSON.parse(editor.value);const r=validatePlan(draft);status.textContent=r.structurallyValid?'Required structural fields passed. Human review is still required.':r.issues.length+' structural issue(s). Human review is still required.';result.textContent=JSON.stringify(r,null,2);}catch(err){status.textContent='Draft could not be reviewed. Correct the JSON or load a sample.';result.textContent=String(err.message);}});
+loadPlan('complete');

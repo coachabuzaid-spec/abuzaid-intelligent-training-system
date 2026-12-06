@@ -33,7 +33,7 @@ Qualification: https://github.com/coachabuzaid-spec/abuzaid-intelligent-training
 Local source screening, artifact integrity and targeted adversarial checks passed. Future changes will follow semantic versioning for the documented API. No production guarantees. Use bounded inputs; callers own security boundaries and integration testing.
 
 Installation from this GitHub release: npm install https://github.com/coachabuzaid-spec/abuzaid-intelligent-training-system/releases/download/v1.0.0/abuzaid-intelligent-training-system-1.0.0.tgz
-Registry publication is separate and not yet confirmed.
+The v1.0.0 npm registry package is published (verification recorded separately).
 
 
 ## License and attribution
@@ -55,3 +55,7 @@ Explore the [browser-based preview](https://coachabuzaid-spec.github.io/abuzaid-
 Registry publication is separate.
 
 Use `validatePlan(unknownInput)` to review required fields. Inspect `issues` and always arrange qualified human review. For the agent skill, use `skills/aits-coaching/SKILL.md` with the included `docs/coaching-standard-draft.md`. This skill does not retrain a model.
+
+## Flagship product workspace
+
+Try the [interactive AITS review workspace](https://coachabuzaid-spec.github.io/abuzaid-intelligent-training-system/#review) with synthetic drafts. Read the [product roadmap](docs/product-roadmap.md) and participate in [public discussions](https://github.com/coachabuzaid-spec/abuzaid-intelligent-training-system/discussions). Supporting libraries have independent release scopes. A paid coach workspace is a proposal, not an available product.

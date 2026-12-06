@@ -3,7 +3,7 @@ export function estimateRestingEnergy({weightKg,heightCm,ageYears,equationVarian
   finite('weightKg',weightKg,1);finite('heightCm',heightCm,1);finite('ageYears',ageYears,18);
   if(!['male','female'].includes(equationVariant)) throw new RangeError('Choose an explicit Mifflin–St Jeor equation variant');
   const kcal=10*weightKg+6.25*heightCm-5*ageYears+(equationVariant==='male'?5:-161);
-  if(kcal<=0)throw new RangeError('Equation produced a nonpositive estimate; verify input');
+  if(!Number.isFinite(kcal)||kcal<=0)throw new RangeError('Equation produced a nonpositive estimate; verify input');
   return {kcal,method:'Mifflin–St Jeor',estimated:true};
 }
 export function estimateDailyEnergy(restingKcal,activityFactor){finite('restingKcal',restingKcal,1);finite('activityFactor',activityFactor,1,3);const kcal=restingKcal*activityFactor;if(!Number.isFinite(kcal))throw new RangeError('overflow');return {kcal,estimated:true,activityFactor};}
