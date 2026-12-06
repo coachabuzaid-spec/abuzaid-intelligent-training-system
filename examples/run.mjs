@@ -1,0 +1,1 @@
+import {validatePlan} from '../src/validate.mjs'; import {sample} from './sample.mjs'; console.log(JSON.stringify(validatePlan(sample),null,2));

@@ -1,0 +1,15 @@
+{
+  "name": "abuzaid-intelligent-training-system",
+  "version": "0.1.0-alpha.1",
+  "private": true,
+  "type": "module",
+  "description": "Experimental decision-support and training-plan structural validation framework",
+  "exports": "./src/validate.mjs",
+  "scripts": {
+    "test": "node --test",
+    "example": "node examples/run.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
