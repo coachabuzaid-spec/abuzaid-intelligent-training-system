@@ -48,3 +48,21 @@ export function validatePlan(plan) {
   }
   return result();
 }
+
+
+// Describe documented weekly set counts, not stimulus, effective sets or medical suitability.
+export function summarizePlanStructure(plan){
+ const validation=validatePlan(plan);
+ if(!validation.structurallyValid)return {...validation,summary:null};
+ let plannedSets=0,exerciseEntries=0;
+ const byDay=new Map();
+ for(const session of plan.sessions){
+  const row=byDay.get(session.day)??{day:session.day,sessions:0,exerciseEntries:0,plannedSets:0};row.sessions++;
+  for(const e of session.exercises){
+   plannedSets+=e.sets;row.plannedSets+=e.sets;exerciseEntries++;row.exerciseEntries++;
+   if(!Number.isSafeInteger(plannedSets))throw new RangeError('planned set count overflow');
+  }
+  byDay.set(session.day,row);
+ }
+ return {...validation,summary:{trainingDays:byDay.size,availableDays:plan.profile.availableDays,sessionCount:plan.sessions.length,exerciseEntries,plannedSets,byDay:[...byDay.values()].sort((a,b)=>a.day-b.day),scope:'documented planned sets only'}};
+}

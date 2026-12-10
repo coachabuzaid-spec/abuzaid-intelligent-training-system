@@ -63,3 +63,5 @@ Try the [interactive AITS review workspace](https://coachabuzaid-spec.github.io/
 ## Technology & founder profile
 
 [Corporate technology profile and portfolio](https://coachabuzaid-spec.github.io/abuzaid-intelligent-training-system/technology.html). Independent initiative; no legal incorporation or commercial AITS launch asserted.
+
+## 1.1.0-beta.1: summarizePlanStructure. Report documented training days, sessions and planned sets only after structural validation. No effective-set, adaptation, fatigue or clinical inference. Requires human review; invalid drafts receive no summary.

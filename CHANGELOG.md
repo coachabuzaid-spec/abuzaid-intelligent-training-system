@@ -14,3 +14,5 @@ First scoped stable Node.js API release. No functional changes from qualified al
 
 ## 0.1.0-alpha.2
 Initial public experimental release.
+
+## 1.1.0-beta.1 - Additive API and regression tests; stable release preserved.

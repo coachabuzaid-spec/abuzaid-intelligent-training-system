@@ -1,0 +1,5 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {summarizePlanStructure} from '../src/validate.mjs';import {sample} from '../examples/sample.mjs';
+test('draft structural summary',()=>{const r=summarizePlanStructure(sample);assert.equal(r.summary.plannedSets,1);assert.equal(r.summary.trainingDays,1);assert.equal(r.requiresHumanReview,true);});
+test('multiple sessions on same day counted correctly',()=>{const p=structuredClone(sample);p.sessions.push(structuredClone(p.sessions[0]));const r=summarizePlanStructure(p);assert.equal(r.summary.trainingDays,1);assert.equal(r.summary.sessionCount,2);assert.equal(r.summary.plannedSets,2);});
+test('invalid plans have no summary',()=>{assert.equal(summarizePlanStructure(null).summary,null);assert.equal(summarizePlanStructure({...sample,status:'approved'}).summary,null);});
+test('overflow rejected',()=>{const p=structuredClone(sample);p.sessions[0].exercises[0].sets=Number.MAX_SAFE_INTEGER;p.sessions.push(structuredClone(p.sessions[0]));assert.throws(()=>summarizePlanStructure(p),RangeError);});
